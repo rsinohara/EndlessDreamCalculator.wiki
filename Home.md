@@ -1,7 +1,7 @@
 Welcome to the EndlessDreamCalculator wiki!
 
   
-First of all, what are the main features:
+First of all, this are the main features:
 
 * Calculate and show total gold spend on a char/ability,
 * Calculate levels you can buy with a certain amount of gold (and starting with your current levels)
